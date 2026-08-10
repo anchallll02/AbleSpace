@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 255 255 255;
+  --surface-muted: 245 246 248;
+  --border: 228 229 233;
+  --accent: 59 91 219; /* blue default */
+  --accent-fg: 255 255 255;
+}
+
+.dark {
+  --surface: 24 24 27;
+  --surface-muted: 32 32 36;
+  --border: 55 55 60;
+}
+
+/* Color Mode accent overrides (applied via data-color on <html>) */
+[data-color='amber'] { --accent: 217 119 6; }
+[data-color='blue'] { --accent: 59 91 219; }
+[data-color='pink'] { --accent: 219 39 119; }
+[data-color='rose'] { --accent: 225 29 72; }
+[data-color='emerald'] { --accent: 5 150 105; }
+[data-color='black'] { --accent: 24 24 27; }
+
+body {
+  background-color: rgb(var(--surface-muted));
+  color: #18181b;
+}
+.dark body {
+  color: #f4f4f5;
+}
+
+* {
+  border-color: rgb(var(--border));
+}
