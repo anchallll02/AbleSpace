@@ -5,8 +5,7 @@ Full Stack Developer (Fresher) technical assessment submission.
 **Live demo:** https://able-space-ruddy.vercel.app
 **Backend API:** https://ablespace-backend.onrender.com/api
 **GitHub repo:** https://github.com/anchallll02/AbleSpace.git
-**Part 2 submission (Caseload / Take Data walkthrough):** see [`docs/part-2-caseload-walkthrough.md`](./docs/part-2-caseload-walkthrough.md)
-
+**Part 2 submission (Caseload / Take Data walkthrough):** https://drive.google.com/file/d/1GRGMiIlXBIxA6rAOS2yEG3VmELNwdH4v/view?usp=drivesdk
 > **Note:** The backend is hosted on Render's free tier, which spins down after ~15 minutes of inactivity. The first request after idle time may take 30–50 seconds to respond while the server wakes up — this is expected, not a bug.
 
 ## Tech Stack
