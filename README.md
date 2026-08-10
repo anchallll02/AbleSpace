@@ -2,8 +2,12 @@
 
 Full Stack Developer (Fresher) technical assessment submission.
 
-**Live demo:** _add your deployed URL here after deploying (Vercel + Render/Railway)_
-**Part 2 submission (Caseload / Take Data walkthrough):** see `/docs/part-2-caseload-walkthrough.md` (or link your video here)
+**Live demo:** https://able-space-ruddy.vercel.app
+**Backend API:** https://ablespace-backend.onrender.com/api
+**GitHub repo:** https://github.com/anchallll02/AbleSpace.git
+**Part 2 submission (Caseload / Take Data walkthrough):** see [`docs/part-2-caseload-walkthrough.md`](./docs/part-2-caseload-walkthrough.md)
+
+> **Note:** The backend is hosted on Render's free tier, which spins down after ~15 minutes of inactivity. The first request after idle time may take 30–50 seconds to respond while the server wakes up — this is expected, not a bug.
 
 ## Tech Stack
 
@@ -13,6 +17,7 @@ Full Stack Developer (Fresher) technical assessment submission.
 | Backend | NestJS, TypeScript |
 | Database | MongoDB (Mongoose) |
 | Auth | JWT — Guest login + simplified Google login |
+| Deployment | Vercel (frontend) + Render (backend) + MongoDB Atlas |
 
 ## Monorepo layout
 
@@ -58,10 +63,17 @@ Built from the provided Figma screenshots rather than a live Figma inspect sessi
 4. The column-visibility "Fields" control seen in a couple of screens isn't implemented (scoped out).
 5. Google login is simplified (no full OAuth consent flow) — see `backend/README.md` for what a production version needs.
 
+## Deployment notes
+
+- **Frontend (Vercel):** Root directory `frontend`. Env var `NEXT_PUBLIC_API_URL` points at the Render backend's `/api` path.
+- **Backend (Render):** Root directory `backend`. Build command `npm install && npm run build`, start command `npm run start:prod`. Env vars: `MONGO_URI` (MongoDB Atlas), `JWT_SECRET`, `JWT_EXPIRES_IN`, `CORS_ORIGIN` (set to the Vercel domain).
+- **Database:** MongoDB Atlas free-tier cluster, network access opened for Render's outbound IPs.
+
 ## Evaluation criteria checklist
 
 - [x] Design fidelity (see deviations above)
 - [x] Theme support with persistence
 - [x] Guest login, reusable components, clean NestJS APIs, validation
 - [x] Responsive design
-- [ ] Part 2 product-understanding write-up — _add after completing_
+- [x] Working deployed live URL
+- [x] Part 2 product-understanding write-up
